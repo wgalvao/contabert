@@ -105,13 +105,17 @@ Temos **5 documentos** para você:
 
 ## 🆘 Precisa de Ajuda?
 
-### 1. Problemas na Instalação?
+### 1. ⚠️ Erro "_lzma" no macOS?
+**Solução rápida**: `pip uninstall torchvision -y`  
+Leia: **[FIX_LZMA.md](FIX_LZMA.md)** ou execute `./fix_lzma_error.sh`
+
+### 2. Problemas na Instalação?
 Leia: **[INSTALL.md](INSTALL.md)**
 
-### 2. Algo não funciona?
+### 3. Algo não funciona?
 Execute: `python test_pipeline.py`
 
-### 3. Erro ao executar?
+### 4. Outros erros?
 Leia: **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)**
 
 ### 4. Quer entender melhor?

@@ -10,24 +10,63 @@ Erro ao carregar modelos: Could not import module 'DistilBertModel'.
 Are this object's requirements defined correctly?
 ```
 
-**Causa**: A biblioteca `transformers` não está instalada ou está com problemas.
+**Causa 1**: A biblioteca `transformers` não está instalada.
 
-**Solução**:
+**Solução 1**:
+```bash
+pip install transformers torch
+```
 
-1. **Instalar transformers e torch**:
-   ```bash
-   pip install transformers torch
-   ```
+**Causa 2**: Erro `ModuleNotFoundError: No module named '_lzma'` (comum no macOS com ASDF)
 
-2. **Ou reinstalar todas as dependências**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+**Sintoma adicional**:
+```
+ModuleNotFoundError: No module named '_lzma'
+```
 
-3. **Verificar instalação**:
-   ```bash
-   python -c "from transformers import DistilBertModel; print('OK')"
-   ```
+**Soluções para o problema _lzma**:
+
+**Opção 1 - Instalar xz e recompilar Python (ASDF)**:
+```bash
+# Instalar xz via Homebrew
+brew install xz
+
+# Reinstalar Python com suporte a lzma
+asdf uninstall python 3.11.6
+asdf install python 3.11.6
+
+# Recriar ambiente virtual
+rm -rf .venv
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+**Opção 2 - Usar Python do sistema ou Homebrew**:
+```bash
+# Instalar Python via Homebrew
+brew install python@3.11
+
+# Usar esse Python
+/opt/homebrew/bin/python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+**Opção 3 - Usar transformers sem torchvision (rápido)**:
+```bash
+# Desinstalar torchvision que causa o problema
+pip uninstall torchvision -y
+
+# Instalar apenas torch e transformers
+pip install torch transformers
+```
+
+**Opção 4 - Testar se funciona mesmo com o aviso**:
+```bash
+# Às vezes o modelo funciona mesmo com o aviso
+python test_pipeline.py
+```
 
 ---
 

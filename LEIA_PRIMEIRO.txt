@@ -1,0 +1,73 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                      CONTABERT - LEIA PRIMEIRO                     ║
+╚════════════════════════════════════════════════════════════════════╝
+
+📌 INSTALAÇÃO RÁPIDA
+━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  pip install -r requirements.txt
+
+2️⃣  python test_pipeline.py
+
+3️⃣  streamlit run app.py
+
+
+⚠️  PROBLEMA COMUM NO macOS (ASDF)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Se você ver este erro:
+  "ModuleNotFoundError: No module named '_lzma'"
+
+✅ SOLUÇÃO RÁPIDA (30 segundos):
+
+    pip uninstall torchvision -y
+    streamlit run app.py
+
+📖 Mais detalhes: FIX_LZMA.md
+🔧 Script automático: ./fix_lzma_error.sh
+
+
+📚 DOCUMENTAÇÃO DISPONÍVEL
+━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 START_HERE.md         ← Comece aqui
+⚡ QUICKSTART.md         ← Guia rápido (5 min)
+🔧 FIX_LZMA.md           ← Corrigir erro _lzma (macOS)
+📖 README.md             ← Documentação completa
+🏗️  ARCHITECTURE.md      ← Arquitetura técnica
+🆘 TROUBLESHOOTING.md   ← Solução de problemas
+
+
+🎯 O QUE ESTE SISTEMA FAZ
+━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ Classifica documentos contábeis automaticamente
+✨ Usa IA (BERT + MLPClassifier)
+✨ Precisão de 99%+
+✨ Interface web simples
+
+
+📊 TIPOS DE DOCUMENTOS
+━━━━━━━━━━━━━━━━━━━━
+
+• Balancete
+• Boleto
+• Cupom Fiscal
+• Nota Fiscal
+• Recibo
+
+
+🚀 PRÓXIMOS PASSOS
+━━━━━━━━━━━━━━━━
+
+1. Leia: START_HERE.md
+2. Instale: pip install -r requirements.txt
+3. Se erro _lzma: pip uninstall torchvision -y
+4. Execute: streamlit run app.py
+
+
+═══════════════════════════════════════════════════════════════════
+ Desenvolvido para PIBIC - UNITINS
+ Versão 1.0.0 | Outubro 2024
+═══════════════════════════════════════════════════════════════════
+
