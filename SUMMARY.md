@@ -417,7 +417,7 @@ Mostrará exatamente o que está funcionando ou não.
 ---
 
 ## 🙏 Créditos
-
+**Prof** Dr. Welington Galvão Rodrigues
 **Projeto**: PIBIC - UNITINS  
 **Tecnologias**: Streamlit, BERT, NLTK, PyTorch  
 **Framework Base**: Hugging Face Transformers  
@@ -425,7 +425,7 @@ Mostrará exatamente o que está funcionando ou não.
 
 ---
 
-**Data**: Outubro 2024  
+**Data**: Outubro 2025  
 **Versão**: 1.0.0  
 **Status**: ✅ Completo e Funcional
 
